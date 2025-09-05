@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "4/zhZVNJ3+g=",
+  "success": true,
+  "projectFilePath": "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/muscar.auto.car-simulator/muscar.auto.car-simulator.csproj",
+  "expectedPackageFiles": [
+    "/Users/macbook/.nuget/packages/system.runtime.compilerservices.unsafe/6.0.0/system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/system.text.encodings.web/6.0.0/system.text.encodings.web.6.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/system.text.json/6.0.0/system.text.json.6.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.netcore.app.ref/6.0.33/microsoft.netcore.app.ref.6.0.33.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.33/microsoft.aspnetcore.app.ref.6.0.33.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.33/microsoft.netcore.app.host.osx-arm64.6.0.33.nupkg.sha512"
+  ],
+  "logs": []
+}

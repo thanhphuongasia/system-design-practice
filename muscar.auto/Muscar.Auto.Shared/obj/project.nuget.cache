@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "Xqel/uYMrOY=",
+  "success": true,
+  "projectFilePath": "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/Muscar.Auto.Shared/Muscar.Auto.Shared.csproj",
+  "expectedPackageFiles": [
+    "/Users/macbook/.nuget/packages/system.runtime.compilerservices.unsafe/6.0.0/system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/system.text.encodings.web/6.0.0/system.text.encodings.web.6.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/system.text.json/6.0.0/system.text.json.6.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.netcore.app.ref/6.0.33/microsoft.netcore.app.ref.6.0.33.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.33/microsoft.aspnetcore.app.ref.6.0.33.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "パッケージ 'System.Text.Json' 6.0.0 に既知の 高 重大度の脆弱性があります、https://github.com/advisories/GHSA-8g4q-xg66-9fp4",
+      "libraryId": "System.Text.Json",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Muscar.Auto.Shared", "Muscar.Auto.Shared\Muscar.Auto.Shared.csproj", "{A29EAF30-8618-4AD1-A608-447E85D83172}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "muscar.auto.car-simulator", "muscar.auto.car-simulator\muscar.auto.car-simulator.csproj", "{26C499EF-846F-4481-996C-AC2EC27027D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "muscar.auto.telemetry-gateway", "muscar.auto.telemetry-gateway\muscar.auto.telemetry-gateway.csproj", "{4E066F9A-517F-4F1E-A371-66EF33BED2F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A29EAF30-8618-4AD1-A608-447E85D83172}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A29EAF30-8618-4AD1-A608-447E85D83172}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A29EAF30-8618-4AD1-A608-447E85D83172}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A29EAF30-8618-4AD1-A608-447E85D83172}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26C499EF-846F-4481-996C-AC2EC27027D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26C499EF-846F-4481-996C-AC2EC27027D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26C499EF-846F-4481-996C-AC2EC27027D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26C499EF-846F-4481-996C-AC2EC27027D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E066F9A-517F-4F1E-A371-66EF33BED2F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E066F9A-517F-4F1E-A371-66EF33BED2F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E066F9A-517F-4F1E-A371-66EF33BED2F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E066F9A-517F-4F1E-A371-66EF33BED2F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

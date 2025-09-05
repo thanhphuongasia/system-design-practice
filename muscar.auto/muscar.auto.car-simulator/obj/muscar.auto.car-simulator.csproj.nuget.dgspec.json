@@ -1,0 +1,164 @@
+{
+  "format": 1,
+  "restore": {
+    "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/muscar.auto.car-simulator/muscar.auto.car-simulator.csproj": {}
+  },
+  "projects": {
+    "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/muscar.auto.car-simulator/muscar.auto.car-simulator.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/muscar.auto.car-simulator/muscar.auto.car-simulator.csproj",
+        "projectName": "muscar.auto.car-simulator",
+        "projectPath": "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/muscar.auto.car-simulator/muscar.auto.car-simulator.csproj",
+        "packagesPath": "/Users/macbook/.nuget/packages/",
+        "outputPath": "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/muscar.auto.car-simulator/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/macbook/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/Muscar.Auto.Shared/Muscar.Auto.Shared.csproj": {
+                "projectPath": "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/Muscar.Auto.Shared/Muscar.Auto.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.33, 6.0.33]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.osx-arm64",
+              "version": "[6.0.33, 6.0.33]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.33, 6.0.33]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.401/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/Muscar.Auto.Shared/Muscar.Auto.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/Muscar.Auto.Shared/Muscar.Auto.Shared.csproj",
+        "projectName": "Muscar.Auto.Shared",
+        "projectPath": "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/Muscar.Auto.Shared/Muscar.Auto.Shared.csproj",
+        "packagesPath": "/Users/macbook/.nuget/packages/",
+        "outputPath": "/Volumes/COMPANY DATA/software/Self Study Materials/udemy.com/Memi lavi/Azure Cloud Architecture CaseStudy/muscar.auto/Muscar.Auto.Shared/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/macbook/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "System.Text.Json": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.33, 6.0.33]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.33, 6.0.33]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.401/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
